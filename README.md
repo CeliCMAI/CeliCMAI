@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/nekofly-logo.png" width="260" alt="NEKOFLY logo" />
+
 # NEKOFLY
 
 **Full-Stack Developer · Software Engineer**
