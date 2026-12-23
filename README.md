@@ -2,13 +2,6 @@
 
 <img src="assets/nekofly-logo.png" width="260" alt="NEKOFLY logo" />
 
-<img
-  src="https://raw.githubusercontent.com/NEKOFLY6/NEKOFLY6/output/github-contribution-grid-snake-dark.svg"
-  width="100%"
-  alt="NEKOFLY contribution snake"
-/>
-
-
 # NEKOFLY
 
 **Full-Stack Developer · Software Engineer**
